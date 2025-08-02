@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Your Landing Page</title>
+  <link href="https://fonts.googleapis.com/css?family=Roboto:400,700&display=swap" rel="stylesheet">
+  <style>
+    body { 
+      font-family: 'Roboto', sans-serif; 
+      margin: 0; 
+      padding: 0; 
+      background: #f6f7fb; 
+      color: #232323; 
+    }
+    header { 
+      background: #4a90e2; 
+      color: #fff;
+      padding: 40px 0 20px 0;
+      text-align: center; 
+    }
+    header h1 { margin: 0 0 10px 0; font-size: 2.5rem; }
+    header p { margin: 0 0 10px 0; font-size: 1.2rem; }
+    nav {
+      margin-top: 20px;
+    }
+    nav a {
+      color: #fff;
+      background: #222;
+      text-decoration: none;
+      padding: 10px 18px;
+      border-radius: 4px;
+      margin: 0 10px;
+      font-weight: bold;
+      transition: background 0.2s;
+    }
+    nav a:hover {
+      background: #2d7dd2;
+    }
+    section {
+      max-width: 800px;
+      margin: 40px auto;
+      background: #fff;
+      padding: 30px;
+      border-radius: 8px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+    }
+    section h2 {
+      margin-top: 0;
+      color: #4a90e2;
+    }
+    .links {
+      margin-top: 15px;
+    }
+    .links a {
+      display: inline-block;
+      margin: 8px 10px;
+      padding: 10px 16px;
+      background: #4a90e2;
+      color: #fff;
+      text-decoration: none;
+      border-radius: 4px;
+      transition: background 0.2s;
+    }
+    .links a:hover {
+      background: #357ab7;
+    }
+    footer {
+      text-align: center;
+      padding: 16px 0;
+      color: #868686;
+      background: #f6f7fb;
+      margin-top: 40px;
+    }
+    @media (max-width: 600px) {
+      section, header { padding: 15px }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Welcome to My Landing Page</h1>
+  <p>Your one-stop hub for all important links and information.</p>
+  <nav>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
+    <a href="#links">Links</a>
+  </nav>
+</header>
+
+<section id="about">
+  <h2>About</h2>
+  <p>
+    Hi! I am [Your Name], and this page is where you can quickly learn about me and find the most important links in one spot.
+  </p>
+  <p>
+    <strong>What you'll find here:</strong>
+    <ul>
+      <li>Key information about what I do</li>
+      <li>Direct links to my projects, profiles, or contact info</li>
+      <li>Simple, fast, and mobile-friendly layout</li>
+    </ul>
+  </p>
+</section>
+
+<section id="links">
+  <h2>Important Links</h2>
+  <div class="links">
+    <a href="https://github.com/" target="_blank">GitHub</a>
+    <a href="https://www.linkedin.com/" target="_blank">LinkedIn</a>
+    <a href="mailto:your@email.com">Email Me</a>
+    <a href="#contact">Contact Form</a>
+    <a href="https://yoursite.com/portfolio" target="_blank">Portfolio</a>
+    <a href="https://yoursite.com/blog" target="_blank">Blog</a>
+  </div>
+</section>
+
+<section id="contact">
+  <h2>Contact</h2>
+  <form action="mailto:your@email.com" method="post" enctype="text/plain">
+    <label>Name:<br>
+      <input type="text" name="name" required style="width:100%;padding:8px;">
+    </label><br><br>
+    <label>Email:<br>
+      <input type="email" name="email" required style="width:100%;padding:8px;">
+    </label><br><br>
+    <label>Message:<br>
+      <textarea name="message" rows="4" required style="width:100%;padding:8px;"></textarea>
+    </label><br><br>
+    <button type="submit" style="background:#4a90e2;color:#fff;padding:10px 22px;border:none;border-radius:4px;">Send</button>
+  </form>
+</section>
+
+<footer>
+  &copy; 2025 [Your Name]. All rights reserved.
+</footer>
+</body>
+</html>
